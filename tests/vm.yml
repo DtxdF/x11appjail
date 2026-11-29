@@ -7,7 +7,7 @@ deployIn:
   labels:
     - !ENV '${WHERE:nonexistent}'
 vmName: 'x11appjail-tests'
-makejail: 'gh+DtxdF/vm-makejail'
+makejail: 'gh+AppJail-makejails/vm'
 overwrite: true
 build-arguments:
   - is_public_vm: '1'
